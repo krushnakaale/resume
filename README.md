@@ -7,6 +7,7 @@
 A central repository for my professional resume, portfolio, and career updates.
 
 [![Download Resume](https://img.shields.io/badge/Download_Resume-PDF-D32F2F?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/krushnakaale/resume/raw/main/krushnakaale_resume.pdf)
+[![View Resume](https://img.shields.io/badge/View_Resume-PDF-0A66C2?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/krushnakaale/resume/blob/main/krushnakaale_resume.pdf)
 [![Portfolio](https://img.shields.io/badge/View_Portfolio-181717?style=for-the-badge&logo=vercel&logoColor=white)](https://krushnakaale.vercel.app/)
 
 ![Format](https://img.shields.io/badge/Format-PDF-blue?style=flat-square)
@@ -22,11 +23,6 @@ This repository provides recruiters, hiring managers, and collaborators with a s
 
 My portfolio complements the resume with project information, technical skills, and professional development.
 
-## Resume
-
-[**View resume (PDF)**](./krushnakaale_resume.pdf) · [**Download PDF**](https://github.com/krushnakaale/resume/raw/main/krushnakaale_resume.pdf)
-
-The resume is available as a PDF for convenient viewing and sharing.
 
 ## Connect with me
 
