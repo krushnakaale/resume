@@ -22,21 +22,11 @@ This repository provides recruiters, hiring managers, and collaborators with a s
 
 My portfolio complements the resume with project information, technical skills, and professional development.
 
-## Resume access
+## Resume
 
-| Resource | Description | Access |
-| --- | --- | --- |
-| Professional resume | Latest published resume in PDF format | [View PDF](./krushnakaale_resume.pdf) |
-| Direct download | Download the resume to your device | [Download PDF](https://github.com/krushnakaale/resume/raw/main/krushnakaale_resume.pdf) |
-| Portfolio website | Explore my work and professional profile | [Visit portfolio](https://krushnakaale.vercel.app/) |
+[**View resume (PDF)**](./krushnakaale_resume.pdf) · [**Download PDF**](https://github.com/krushnakaale/resume/raw/main/krushnakaale_resume.pdf)
 
-## Repository structure
-
-```text
-resume/
-├── README.md
-└── krushnakaale_resume.pdf
-```
+The resume is available as a PDF for convenient viewing and sharing.
 
 ## Connect with me
 
